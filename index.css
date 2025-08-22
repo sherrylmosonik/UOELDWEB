@@ -1,0 +1,169 @@
+body{
+    margin: 0;  
+    padding: 0;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    height: 19vh;
+}
+.first{
+    background-color: rgb(9, 9, 125);
+    padding: 12px;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.x{
+    position:fixed;
+    top: 12px;
+    right: 50px;
+}
+.note{
+    position: relative;
+    left: 550px;
+
+}
+.second{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 98%;
+}
+.navigation nav ul{
+    display: flex;
+    align-self: center;
+    gap: 10px;
+}
+.navigation nav li{
+    list-style: none;
+}
+.navigation li a:hover{
+    color: rgb(125,4,4);
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+.navigation li a.active{
+    color: rgb(125,4,4);
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+.endownment{
+    background-color: rgb(125, 4, 4);
+    color: white;
+    padding: 15px 20px;
+    align-items: center;
+}
+.solid{
+    background-color: white;
+    padding: 26px 16px;
+    align-items: center;
+}
+.dropdown{
+    position: relative;
+    bottom: 3px;
+}
+.extras{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+
+}
+.solid:hover{
+    background-color:   rgb(224, 152, 17);
+    padding: 26px 16px;
+    margin-top: 0;
+    
+}
+.solid-1:hover{
+    background-color: rgb(224, 152, 17);
+    padding: 15px 20px;
+}
+.navigation nav a{
+    font-weight: 900;
+    text-decoration: none;
+    color: black;
+}
+.logo{
+    width: 20%;
+}
+.logo img{
+    width: 100%;
+}
+.new-combo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.background{
+    background-image: url(/Assets/Images/portrait-nurse-scrubs-clinic.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    width: 100vw;
+    background-size: cover;
+}
+.mou{
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    width: 76%;
+    margin: auto;
+    position: relative;
+    bottom: 120px;
+    left: 120px;
+}
+.mou-child a{
+    color: rgb(147, 97, 4);
+    text-decoration: none;
+}
+.mou-2{
+    display: flex;
+    border-radius: 5px;
+    background: linear-gradient(to right,rgb(4,4,65));
+    align-items: center;
+    gap: 5px; 
+}
+.mou-child p{
+    font-size: 20px;
+}
+.number{
+    color: rgb(4,4,65);
+    font-weight: 900;
+    font-size: 30px;
+}
+.hello{
+    padding: 48px 20px;
+}
+.hello:hover{
+    background-color: rgb(162, 115, 27);
+}
+.body1{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    padding-top: 40px;
+}
+.item1{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 140px;
+    margin-right: -20px;
+}
+.item1 p{
+    width: 60%;
+}
+.item2{
+    background-color: rgb(171, 86, 33);
+    display: flex;
+    flex-direction: column;
+}
+.item3{
+    background-color: rgb(123, 16, 16);
+    display: flex;
+    flex-direction: column;
+}
